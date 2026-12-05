@@ -1,0 +1,93 @@
+2026-12-05T14:00:03.254Z INFO  api.request method=GET path=/api/orders/7468 status=200 duration=18ms ip=10.0.1.212
+2026-12-05T14:00:04.474Z INFO  worker.job id=696 type=send_receipt done in 129ms
+2026-12-05T14:00:06.138Z INFO  api.request method=GET path=/api/orders/2408 status=200 duration=67ms ip=10.0.6.19
+2026-12-05T14:00:08.192Z INFO  api.request method=GET path=/api/orders/7955 status=200 duration=19ms ip=10.0.9.33
+2026-12-05T14:00:10.745Z INFO  api.request method=GET path=/api/orders/2013 status=200 duration=85ms ip=10.0.9.103
+2026-12-05T14:00:11.326Z INFO  api.request method=GET path=/api/orders/1763 status=200 duration=83ms ip=10.0.2.76
+2026-12-05T14:00:15.247Z INFO  api.request method=GET path=/api/orders/9858 status=200 duration=27ms ip=10.0.9.80
+2026-12-05T14:00:17.205Z INFO  api.request method=GET path=/api/orders/4078 status=200 duration=59ms ip=10.0.1.142
+2026-12-05T14:00:18.677Z INFO  api.request method=GET path=/api/orders/1976 status=200 duration=38ms ip=10.0.7.176
+2026-12-05T14:00:22.895Z INFO  worker.job id=421 type=send_receipt done in 338ms
+2026-12-05T14:00:26.470Z INFO  api.request method=GET path=/api/orders/5911 status=200 duration=43ms ip=10.0.2.180
+2026-12-05T14:00:28.183Z INFO  api.request method=GET path=/api/orders/5919 status=200 duration=79ms ip=10.0.7.226
+2026-12-05T14:00:31.846Z INFO  api.request method=GET path=/api/orders/8353 status=200 duration=48ms ip=10.0.9.20
+2026-12-05T14:00:32.624Z INFO  api.request method=GET path=/api/orders/7850 status=200 duration=33ms ip=10.0.5.40
+2026-12-05T14:00:36.531Z INFO  api.request method=GET path=/api/orders/1642 status=200 duration=21ms ip=10.0.8.148
+2026-12-05T14:00:39.448Z INFO  api.request method=GET path=/api/orders/6737 status=200 duration=88ms ip=10.0.7.150
+2026-12-05T14:00:43.170Z INFO  api.request method=GET path=/api/orders/2533 status=200 duration=46ms ip=10.0.7.180
+2026-12-05T14:00:44.162Z INFO  worker.job id=848 type=send_receipt done in 258ms
+2026-12-05T14:00:48.391Z INFO  api.request method=GET path=/api/orders/7320 status=200 duration=56ms ip=10.0.0.242
+2026-12-05T14:00:52.463Z INFO  api.request method=GET path=/api/orders/3753 status=200 duration=90ms ip=10.0.1.128
+2026-12-05T14:00:53.323Z INFO  api.request method=GET path=/api/orders/5709 status=200 duration=28ms ip=10.0.3.103
+2026-12-05T14:00:57.992Z INFO  api.request method=GET path=/api/orders/9134 status=200 duration=22ms ip=10.0.2.116
+2026-12-05T14:01:01.662Z INFO  api.request method=GET path=/api/orders/5552 status=200 duration=29ms ip=10.0.6.223
+2026-12-05T14:01:04.823Z INFO  api.request method=GET path=/api/orders/7804 status=200 duration=57ms ip=10.0.6.247
+2026-12-05T14:01:06.254Z INFO  api.request method=GET path=/api/orders/2359 status=200 duration=34ms ip=10.0.2.61
+2026-12-05T14:01:08.112Z INFO  worker.job id=596 type=send_receipt done in 193ms
+2026-12-05T14:01:11.388Z INFO  api.request method=GET path=/api/orders/1067 status=200 duration=30ms ip=10.0.6.138
+2026-12-05T14:01:14.724Z INFO  api.request method=GET path=/api/orders/6220 status=200 duration=28ms ip=10.0.8.245
+2026-12-05T14:01:15.567Z INFO  api.request method=GET path=/api/orders/7428 status=200 duration=62ms ip=10.0.6.102
+2026-12-05T14:01:16.593Z INFO  api.request method=GET path=/api/orders/7560 status=200 duration=19ms ip=10.0.3.19
+2026-12-05T14:01:18.551Z INFO  api.request method=GET path=/api/orders/3659 status=200 duration=26ms ip=10.0.5.155
+2026-12-05T14:01:19.204Z INFO  api.request method=GET path=/api/orders/1003 status=200 duration=84ms ip=10.0.2.139
+2026-12-05T14:01:20.472Z INFO  api.request method=GET path=/api/orders/1417 status=200 duration=21ms ip=10.0.3.159
+2026-12-05T14:01:24.252Z INFO  worker.job id=749 type=send_receipt done in 229ms
+2026-12-05T14:01:27.716Z INFO  api.request method=GET path=/api/orders/6966 status=200 duration=72ms ip=10.0.1.31
+2026-12-05T14:01:31.577Z INFO  api.request method=GET path=/api/orders/8870 status=200 duration=73ms ip=10.0.4.23
+2026-12-05T14:01:33.204Z INFO  api.request method=GET path=/api/orders/6613 status=200 duration=45ms ip=10.0.7.214
+2026-12-05T14:01:35.628Z INFO  api.request method=GET path=/api/orders/1378 status=200 duration=38ms ip=10.0.8.94
+2026-12-05T14:01:37.806Z INFO  api.request method=GET path=/api/orders/9899 status=200 duration=15ms ip=10.0.8.78
+2026-12-05T14:01:38.812Z INFO  api.request method=GET path=/api/orders/5278 status=200 duration=78ms ip=10.0.5.234
+2026-12-05T14:01:40.464Z INFO  api.request method=GET path=/api/orders/4650 status=200 duration=80ms ip=10.0.8.201
+2026-12-05T14:01:43.751Z INFO  worker.job id=328 type=send_receipt done in 199ms
+2026-12-05T14:01:45.937Z INFO  api.request method=GET path=/api/orders/7564 status=200 duration=41ms ip=10.0.3.134
+2026-12-05T14:01:49.464Z INFO  api.request method=GET path=/api/orders/1474 status=200 duration=15ms ip=10.0.4.122
+2026-12-05T14:01:52.298Z INFO  api.request method=GET path=/api/orders/6640 status=200 duration=69ms ip=10.0.5.246
+2026-12-05T14:01:55.182Z INFO  api.request method=GET path=/api/orders/4612 status=200 duration=25ms ip=10.0.3.122
+2026-12-05T14:01:57.445Z WARN  db.pool connections in use 17/20, waiting=0
+2026-12-05T14:01:59.594Z WARN  db.pool connections in use 18/20, waiting=1
+2026-12-05T14:02:00.590Z WARN  db.pool connections in use 19/20, waiting=2
+2026-12-05T14:02:03.918Z WARN  db.pool connections in use 20/20, waiting=3
+2026-12-05T14:02:04.954Z WARN  db.pool connections in use 21/20, waiting=4
+2026-12-05T14:02:05.497Z WARN  db.pool connections in use 22/20, waiting=5
+2026-12-05T14:02:07.589Z ERROR db.pool timeout acquiring connection after 5000ms (pool=orders-db size=20)
+2026-12-05T14:02:09.544Z ERROR api.request method=POST path=/api/checkout status=503 duration=5081ms ip=10.0.5.24
+2026-12-05T14:02:13.574Z WARN  worker.job id=511 type=report_export holding connection for 77s
+2026-12-05T14:02:14.842Z ERROR db.pool timeout acquiring connection after 5000ms (pool=orders-db size=20)
+2026-12-05T14:02:16.274Z ERROR api.request method=POST path=/api/checkout status=503 duration=5016ms ip=10.0.0.40
+2026-12-05T14:02:20.925Z ERROR db.pool timeout acquiring connection after 5000ms (pool=orders-db size=20)
+2026-12-05T14:02:22.726Z ERROR api.request method=POST path=/api/checkout status=503 duration=5076ms ip=10.0.7.170
+2026-12-05T14:02:25.259Z ERROR db.pool timeout acquiring connection after 5000ms (pool=orders-db size=20)
+2026-12-05T14:02:27.121Z ERROR api.request method=POST path=/api/checkout status=503 duration=5001ms ip=10.0.1.136
+2026-12-05T14:02:29.544Z ERROR db.pool timeout acquiring connection after 5000ms (pool=orders-db size=20)
+2026-12-05T14:02:31.945Z ERROR api.request method=POST path=/api/checkout status=503 duration=5027ms ip=10.0.0.66
+2026-12-05T14:02:33.399Z ERROR db.pool timeout acquiring connection after 5000ms (pool=orders-db size=20)
+2026-12-05T14:02:35.882Z ERROR api.request method=POST path=/api/checkout status=503 duration=5075ms ip=10.0.5.68
+2026-12-05T14:02:39.954Z WARN  worker.job id=234 type=report_export holding connection for 33s
+2026-12-05T14:02:42.569Z ERROR db.pool timeout acquiring connection after 5000ms (pool=orders-db size=20)
+2026-12-05T14:02:46.946Z ERROR api.request method=POST path=/api/checkout status=503 duration=5064ms ip=10.0.2.138
+2026-12-05T14:02:48.636Z ERROR db.pool timeout acquiring connection after 5000ms (pool=orders-db size=20)
+2026-12-05T14:02:49.993Z ERROR api.request method=POST path=/api/checkout status=503 duration=5056ms ip=10.0.2.157
+2026-12-05T14:02:50.894Z ERROR db.pool timeout acquiring connection after 5000ms (pool=orders-db size=20)
+2026-12-05T14:02:52.276Z ERROR api.request method=POST path=/api/checkout status=503 duration=5018ms ip=10.0.7.160
+2026-12-05T14:02:53.669Z ERROR db.pool timeout acquiring connection after 5000ms (pool=orders-db size=20)
+2026-12-05T14:02:54.433Z ERROR api.request method=POST path=/api/checkout status=503 duration=5087ms ip=10.0.8.137
+2026-12-05T14:02:58.903Z ERROR db.pool timeout acquiring connection after 5000ms (pool=orders-db size=20)
+2026-12-05T14:02:59.673Z ERROR api.request method=POST path=/api/checkout status=503 duration=5007ms ip=10.0.3.50
+2026-12-05T14:03:02.143Z WARN  worker.job id=890 type=report_export holding connection for 36s
+2026-12-05T14:03:06.675Z ERROR db.pool timeout acquiring connection after 5000ms (pool=orders-db size=20)
+2026-12-05T14:03:07.878Z ERROR api.request method=POST path=/api/checkout status=503 duration=5008ms ip=10.0.7.85
+2026-12-05T14:03:09.809Z ERROR db.pool timeout acquiring connection after 5000ms (pool=orders-db size=20)
+2026-12-05T14:03:12.563Z ERROR api.request method=POST path=/api/checkout status=503 duration=5065ms ip=10.0.8.208
+2026-12-05T14:03:16.619Z ERROR db.pool timeout acquiring connection after 5000ms (pool=orders-db size=20)
+2026-12-05T14:03:18.815Z ERROR api.request method=POST path=/api/checkout status=503 duration=5066ms ip=10.0.4.238
+2026-12-05T14:03:20.960Z ERROR db.pool timeout acquiring connection after 5000ms (pool=orders-db size=20)
+2026-12-05T14:03:24.240Z ERROR api.request method=POST path=/api/checkout status=503 duration=5053ms ip=10.0.1.102
+2026-12-05T14:03:28.423Z ERROR db.pool timeout acquiring connection after 5000ms (pool=orders-db size=20)
+2026-12-05T14:03:29.787Z ERROR api.request method=POST path=/api/checkout status=503 duration=5030ms ip=10.0.6.20
+2026-12-05T14:03:31.785Z WARN  worker.job id=410 type=report_export holding connection for 80s
+2026-12-05T14:03:32.895Z ERROR db.pool timeout acquiring connection after 5000ms (pool=orders-db size=20)
+2026-12-05T14:03:34.833Z ERROR api.request method=POST path=/api/checkout status=503 duration=5082ms ip=10.0.5.38
+2026-12-05T14:03:37.240Z ERROR db.pool timeout acquiring connection after 5000ms (pool=orders-db size=20)
+2026-12-05T14:03:41.324Z ERROR api.request method=POST path=/api/checkout status=503 duration=5095ms ip=10.0.1.103
+2026-12-05T14:03:45.266Z FATAL healthcheck failed 3 times in a row, marking instance unhealthy
